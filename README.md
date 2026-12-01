@@ -1,4 +1,12 @@
-# Personal Portfolio Website
+# 🌐 Personal Portfolio Website
+
+## 🚀 View My Live Portfolio
+
+### [Click Here to Visit My Portfolio](https://mythili322.github.io/Personal-Portfolio-Website/)
+
+Explore my personal portfolio to learn about my profile, technical skills, projects, education, and contact information.
+
+---
 
 ## Description
 
@@ -15,6 +23,7 @@ A responsive personal portfolio website created using HTML, CSS and JavaScript. 
 - Contact section
 - Interactive project and skill cards
 - Responsive layout using CSS Grid and Flexbox
+- Direct links to GitHub projects
 
 ## Technologies Used
 
@@ -38,4 +47,7 @@ A responsive personal portfolio website created using HTML, CSS and JavaScript. 
 
 ## Author
 
-Suryavamsham Mythili
+**Suryavamsham Mythili**
+
+- **GitHub:** [mythili322](https://github.com/mythili322)
+- **Live Portfolio:** [Visit My Website](https://mythili322.github.io/Personal-Portfolio-Website/)
